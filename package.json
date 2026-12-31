@@ -1,0 +1,11 @@
+{
+  "name": "devcore_trivia",
+  "version": "1.0.0",
+  "author": "DevCore",
+  "description": "Wizarding quiz in chat with a saved leaderboard.",
+  "license": "MIT",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "errorBehavior": "stop"
+  }
+}
